@@ -1,0 +1,108 @@
+.page {
+  padding: 20px;
+}
+
+/* Product card styles */
+.product-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.product-card {
+  width: 220px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+}
+
+.img-box {
+  height: 100px;
+  background: #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.stock.in {
+  background: #d4f4dd;
+  color: green;
+}
+
+.stock.out {
+  background: #f8d7da;
+  color: red;
+}
+body {
+  margin: 0;
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Title styling */
+.title {
+  margin-bottom: 25px;
+}
+
+/* Add shadow to product cards */
+.product-card {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Center cards nicely */
+.product-grid {
+  justify-content: flex-start;
+}
+
+/* PERSON PAGE IMPROVEMENTS */
+.person-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.person-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.person-name {
+  margin-bottom: 5px;
+}
+
+.age {
+  font-weight: 500;
+}
+
+.intro {
+  font-style: italic;
+  color: #555;
+  margin: 8px 0;
+}
+
+.extra {
+  margin-top: 5px;
+}
+
+/* NAVBAR STYLE (top links fix) */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 12px 20px;
+}
+
+.logo {
+  color: white;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
